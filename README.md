@@ -29,7 +29,7 @@
 * **10:55 AM – 11:35 AM | Chapel of the Holy Cross (`780 Chapel Rd, Sedona, AZ 86336`):** Panoramic terrace views of Cathedral Rock, Bell Rock, and Courthouse Butte. Flush restrooms & **free** parking.
 * **11:35 AM – 12:45 PM | Drive to Flagstaff:** Add waypoint `I-17 N & AZ-179, Rimrock, AZ` so Google Maps routes via SR 179 S → I-17 N and avoids flooded SR 89A through Oak Creek Canyon (~1 hr 10 min).
 * **12:45 PM – 2:00 PM | Free Snow Walk (`Fort Tuthill County Park, 2446 Ft Tuthill Lp, Flagstaff, AZ 86005`):** Off I-17 Exit 337; walk shaded ponderosa pine trails during peak afternoon warmth (~8°C–9°C). Restrooms on-site; **free** entry & parking (skip paid tubing next door).
-* **2:00 PM – 2:20 PM | Hotel Check-In (`Super 8 by Wyndham Flagstaff, 3725 N Kaspar Dr, Flagstaff, AZ 86004`):** Arrive ~3 hours before sunset (5:21 PM; standard check-in is 3:00 PM—request early check-in or drop bags). **Free** self-parking, Wi-Fi, and continental breakfast.
+* **2:00 PM – 2:20 PM | Hotel Check-In (`Super 8 by Wyndham Flagstaff, 3725 N Kaspar Dr, Flagstaff, AZ 86004`):** Arrive ~3 hours before sunset (5:21 PM; standard check-in is 3:00 PM—request early check-in or drop bags). **Free** self-parking, Wi-Fi, and continental breakfast. *(Optional nearby grocery/gear stop: **Walmart Supercenter**, `2601 E Huntington Dr, Flagstaff, AZ 86004`, open 6:00 AM – 11:00 PM).*
 
 ---
 
@@ -56,5 +56,5 @@
 * **10:20 AM – 11:30 AM | Drive to West Sedona:** Add waypoint `I-17 N & AZ-179, Rimrock, AZ` (routes SR 89A N → I-17 S → Exit 298 SR 179 N → SR 89A W, ~1 hr 10 min).
 * **11:30 AM – 1:05 PM | Posse Grounds Park & Ride → Soldier Pass Shuttle (`Posse Grounds Park and Ride, 20 Carruth Dr, Sedona, AZ 86336`):** Park in the **free** 260-space lot (full public restrooms & water). Ride the **free** Route 14 shuttle at **12:00 PM** (8-min ride) to Soldier Pass Trailhead for towering red rock walls; take the **12:43 PM** return bus back to your car at 12:51 PM.
 * **1:05 PM – 1:45 PM | Airport Mesa Overlook (`Airport Mesa Overlook, 483 Airport Rd, Sedona, AZ 86336`):** 360° panorama of Sedona's skyline steps from the lot. **$3** city parking; no restrooms.
-* **1:45 PM – 2:15 PM | Optional Cathedral Rock Pullouts & Lunch:** **Free** roadside pullouts along `Upper Red Rock Loop Rd, Sedona, AZ`. Optional pork-free chicken lunch nearby at **Jay Bird's Chicken** (`1490 W State Rte 89A, Sedona, AZ 86336`, opens 11:00 AM).
-* **2:15 PM – 4:15 PM | Return to Phoenix:** Drive SR 179 S → I-17 S → AZ-51 S (~2 hrs, warm 10°C–16°C drive) back to `4722 E Bell Rd, Phoenix, AZ 85032`.
+* **1:45 PM – 2:30 PM | Crescent Moon Ranch / Red Rock Crossing & Lunch (`333 Red Rock Crossing Rd, Sedona, AZ 86336`):** Off Upper Red Rock Loop Rd; flat, kid-friendly creek trails for Sedona's iconic water reflection photo of Cathedral Rock. Flush restrooms; **$12–$15/vehicle** day-use gate fee ($5 Red Rock Pass not accepted). Optional pork-free chicken lunch nearby at **Jay Bird's Chicken** (`1490 W State Rte 89A, Sedona, AZ 86336`, opens 11:00 AM).
+* **2:30 PM – 4:30 PM | Return to Phoenix:** Drive SR 179 S → I-17 S → AZ-51 S (~2 hrs, warm 10°C–16°C drive) back to `4722 E Bell Rd, Phoenix, AZ 85032`.
