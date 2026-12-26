@@ -1,10 +1,10 @@
 # Arizona 3-Day Scenic Road Trip (Dec 27–29, 2026)
 
-| Day | Location | Low / High Temp | Above Freezing (>32°F) |
+| Day | Location | Low / High Temp | Above Freezing (>0°C) |
 | :--- | :--- | :--- | :--- |
-| **Day 1 (Sun, Dec 27)** | Phoenix → Sedona → Flagstaff | Sedona: 34°F / 58°F<br>Flagstaff: 22°F / 48°F | Sedona: All day<br>Flagstaff: 9:30 AM – 6:30 PM |
-| **Day 2 (Mon, Dec 28)** | Flagstaff → Grand Canyon South Rim | Grand Canyon: 27°F / 40°F<br>Flagstaff: 23°F / 46°F | Grand Canyon: 9:30 AM – 7:30 PM<br>Flagstaff: 9:30 AM – 6:30 PM |
-| **Day 3 (Tue, Dec 29)** | Flagstaff → West Sedona → Phoenix | Flagstaff: 29°F / 41°F<br>Sedona: 35°F / 58°F | Flagstaff: 9:30 AM – 5:30 PM<br>Sedona/Phoenix: All day |
+| **Day 1 (Sun, Dec 27)** | Phoenix → Sedona → Flagstaff | Sedona: 1°C / 14°C<br>Flagstaff: -6°C / 9°C | Sedona: All day<br>Flagstaff: 9:30 AM – 6:30 PM |
+| **Day 2 (Mon, Dec 28)** | Flagstaff → Grand Canyon South Rim | Grand Canyon: -3°C / 4°C<br>Flagstaff: -5°C / 8°C | Grand Canyon: 9:30 AM – 7:30 PM<br>Flagstaff: 9:30 AM – 6:30 PM |
+| **Day 3 (Tue, Dec 29)** | Flagstaff → West Sedona → Phoenix | Flagstaff: -2°C / 5°C<br>Sedona: 2°C / 14°C | Flagstaff: 9:30 AM – 5:30 PM<br>Sedona/Phoenix: All day |
 
 ---
 
@@ -18,7 +18,7 @@
 * **10:25 AM – 10:55 AM | Bell Rock & Courthouse Butte (`Bell Rock Vista Trailhead, Sedona, AZ`):** Close-up red rock views right from the lot. Vault toilets; **free** parking under 15 mins (or **$5** Red Rock Pass).
 * **10:55 AM – 11:35 AM | Chapel of the Holy Cross (`780 Chapel Rd, Sedona, AZ 86336`):** Panoramic terrace views of Cathedral Rock, Bell Rock, and Courthouse Butte. Flush restrooms & **free** parking.
 * **11:35 AM – 12:45 PM | Drive to Flagstaff:** Add waypoint `I-17 N & AZ-179, Rimrock, AZ` so Google Maps routes via SR 179 S → I-17 N and avoids flooded SR 89A through Oak Creek Canyon (~1 hr 10 min).
-* **12:45 PM – 2:00 PM | Free Snow Walk (`Fort Tuthill County Park, 2446 Ft Tuthill Lp, Flagstaff, AZ 86005`):** Off I-17 Exit 337; walk shaded ponderosa pine trails during peak afternoon warmth (~46°F–48°F). Restrooms on-site; **free** entry & parking (skip paid tubing next door).
+* **12:45 PM – 2:00 PM | Free Snow Walk (`Fort Tuthill County Park, 2446 Ft Tuthill Lp, Flagstaff, AZ 86005`):** Off I-17 Exit 337; walk shaded ponderosa pine trails during peak afternoon warmth (~8°C–9°C). Restrooms on-site; **free** entry & parking (skip paid tubing next door).
 * **2:00 PM – 2:20 PM | Hotel Check-In (`Club Wyndham Flagstaff, 1900 N Country Club Dr, Flagstaff, AZ 86004`):** Arrive nearly 3 hours before sunset (5:21 PM). **Free** self-parking (decline optional timeshare desk invite); full kitchen in condo.
 
 ---
@@ -26,7 +26,7 @@
 ### Day 2 — Monday, Dec 28 (US-180 Snow Onward → Grand Canyon Right-Side Viewpoints)
 *(Call **928-638-7496** at 9:00 AM to verify Desert View Dr / AZ-64 E is open; call **1-844-256-7669** for snow depth. Counter-clockwise loop puts all Grand Canyon pullouts on your **right side**).*
 
-* **9:30 AM – 9:50 AM | Depart Hotel:** Leave `Club Wyndham Flagstaff, 1900 N Country Club Dr, Flagstaff, AZ 86004` once temps exceed 32°F; head north on US-180.
+* **9:30 AM – 9:50 AM | Depart Hotel:** Leave `Club Wyndham Flagstaff, 1900 N Country Club Dr, Flagstaff, AZ 86004` once temps exceed 0°C; head north on US-180.
 * **9:50 AM – 10:15 AM | Free Snow Stop 1 (`Humphreys Peak Lookout, Peak View Winter Recreation and Parking Area` or `35.3193, -111.7204`):** Paved lot on US-180 with mountain views and snow in the pines. Vault toilet; **free** parking.
 * **10:25 AM – 10:55 AM | Free Snow Stop 2 (`35.3847, -111.7339`):** Walker Lake Winter Parking Area (use exact coordinates; do NOT turn onto dirt FR 522). Highest-elevation paved lot for deeper snow. Vault toilet; **free** parking.
 * **10:55 AM – 12:15 PM | Drive to Grand Canyon East Entrance:** Continue US-180 N → US-89 N → AZ-64 W (~1 hr 20 min). Entry is **$35/car** (7-day pass, **card only**; +$100/person non-US resident surcharge age 16+ without Annual Pass).
@@ -47,4 +47,4 @@
 * **11:30 AM – 1:05 PM | Posse Grounds Park & Ride → Soldier Pass Shuttle (`Posse Grounds Park and Ride, 20 Carruth Dr, Sedona, AZ 86336`):** Park in the **free** 260-space lot (full public restrooms & water). Ride the **free** Route 14 shuttle at **12:00 PM** (8-min ride) to Soldier Pass Trailhead for towering red rock walls; take the **12:43 PM** return bus back to your car at 12:51 PM.
 * **1:05 PM – 1:45 PM | Airport Mesa Overlook (`Airport Mesa Overlook, 483 Airport Rd, Sedona, AZ 86336`):** 360° panorama of Sedona's skyline steps from the lot. **$3** city parking; no restrooms.
 * **1:45 PM – 2:15 PM | Optional Cathedral Rock Pullouts & Lunch:** **Free** roadside pullouts along `Upper Red Rock Loop Rd, Sedona, AZ`. Optional pork-free chicken lunch nearby at **Jay Bird's Chicken** (`1490 W State Rte 89A, Sedona, AZ 86336`, opens 11:00 AM).
-* **2:15 PM – 4:15 PM | Return to Phoenix:** Drive SR 179 S → I-17 S → AZ-51 S (~2 hrs, warm 50s°F–60s°F drive) back to `4722 E Bell Rd, Phoenix, AZ 85032`.
+* **2:15 PM – 4:15 PM | Return to Phoenix:** Drive SR 179 S → I-17 S → AZ-51 S (~2 hrs, warm 10°C–16°C drive) back to `4722 E Bell Rd, Phoenix, AZ 85032`.
