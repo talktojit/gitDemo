@@ -55,15 +55,20 @@
 
 ---
 
-### Day 3 — Tuesday, Dec 29 (Oak Creek Rim → West Sedona Hop-On/Off → Phoenix)
-* **Route Map:** [Day 3 Google Maps Route](PASTE_DAY_3_MAP_LINK_HERE)
+### Day 3 — Tuesday, Dec 29 (Oak Creek Rim → Sedona Overlooks → Camp Verde → Phoenix)
 
-* **9:30 AM – 9:55 AM | Check Out & Drive South on SR 89A:** Depart `Super 8 by Wyndham Flagstaff, 3725 N Kaspar Dr, Flagstaff, AZ 86004` (SR 89A is open from Flagstaff down to MP 390).
-* **9:55 AM – 10:20 AM | Parking Stop 1 — Oak Creek Vista (`Oak Creek Vista, AZ-89A, Flagstaff, AZ`):** Top-rim overlook looking down into Oak Creek Canyon switchbacks. Vault toilets; **free** parking. Turn back north toward Flagstaff/I-17 after stop.
-* **10:20 AM – 11:30 AM | Drive to West Sedona:** Add waypoint `I-17 N & AZ-179, Rimrock, AZ` (routes SR 89A N → I-17 S → Exit 298 SR 179 N → SR 89A W, ~1 hr 10 min).
-* **11:30 AM – 1:05 PM | Parking Stop 2 — Posse Grounds Park & Ride (`Posse Grounds Park and Ride, 20 Carruth Dr, Sedona, AZ 86336`):** Park in the **free** 260-space lot (full public restrooms & water) and ride the free shuttle:
-  * **Soldier Pass Trailhead (via Free Route 14 Shuttle):** Board at **12:00 PM** (8-min ride) for towering red rock walls; take the **12:43 PM** return bus back to your car at 12:51 PM.
-* **1:05 PM – 1:45 PM | Parking Stop 3 — Airport Mesa Overlook (`Airport Mesa Overlook, 483 Airport Rd, Sedona, AZ 86336`):** 360° panorama of Sedona's skyline steps from the lot. **$3** city parking; no restrooms.
-* **1:45 PM – 2:30 PM | Parking Stop 4 — Crescent Moon Ranch / Red Rock Crossing (`333 Red Rock Crossing Rd, Sedona, AZ 86336`):** Off Upper Red Rock Loop Rd; flat, kid-friendly creek trails for Sedona's iconic water reflection photo of Cathedral Rock. Flush restrooms; **$12–$15/vehicle** day-use gate fee ($5 Red Rock Pass not accepted).
-  * **Optional Lunch Nearby:** Pork-free chicken lunch at **Jay Bird's Chicken** (`1490 W State Rte 89A, Sedona, AZ 86336`, opens 11:00 AM).
-* **2:30 PM – 4:30 PM | Return to Phoenix:** Drive SR 179 S → I-17 S → AZ-51 S (~2 hrs, warm 10°C–16°C drive) back to `4722 E Bell Rd, Phoenix, AZ 85032`.
+- **Route Map:** [Day 3 Google Maps Route] (https://maps.app.goo.gl/PmnyUi1xkoFuzAhu8)
+- **9:25 AM – 9:47 AM | Drive to Oak Creek Rim (~16 miles · 22 mins):** Check out of Super 8 Flagstaff (3725 N Kaspar Dr) and drive south via I-40 W → I-17 S → SR 89A S.
+- **9:47 AM – 10:07 AM | Stop 1 — Oak Creek Vista (AZ-89A, Flagstaff, AZ):** Canyon-rim viewpoint above the switchbacks with vault toilets and **free** parking. Turn north toward Flagstaff/I-17 afterward.
+- **10:07 AM – 11:00 AM | Drive to South Sedona (~56 miles · 53 mins):** Route via SR 89A N → I-17 S → Exit 298 (SR 179 N) into the Village of Oak Creek.
+- **11:00 AM – 11:20 AM | Stop 2 — Coffee & Restroom Break at Speedway (6509 AZ-179, Sedona, AZ 86351):** Easy pull-in stop along SR 179 with restrooms, hot coffee, snacks, and **free** parking.
+- **11:20 AM – 11:38 AM | Drive to Airport Mesa (~8 miles · 18 mins):** Head north on SR 179 N through the roundabouts, turn left onto SR 89A W, and turn left up Airport Rd.
+- **11:38 AM – 12:15 PM | Stop 3 — Sedona Airport Scenic Lookout (538 Airport Rd, Sedona, AZ 86336):** Upper mesa lot (**$3** all-day parking; Red Rock Pass not valid) offering 360° red rock views right beside your car with zero hiking (no restrooms).
+- **12:15 PM – 12:24 PM | Drive to West Sedona (~3.4 miles · 9 mins):** Head down Airport Rd, turn left onto W SR 89A, and turn right onto Andante Dr to Pueblo Dr.
+- **12:24 PM – 12:55 PM | Stop 4 — Amitabha Stupa and Peace Park (2650 Pueblo Dr, Sedona, AZ 86336):** **Free** entry and **free** on-site parking lot; short, flat walk to the 36-foot stupa and prayer wheels (portable toilet available; keep voices quiet).
+- **12:55 PM – 1:04 PM | Drive to Cathedral Rock Overlook (~3.2 miles · 9 mins):** Take Andante Dr back to W SR 89A W, then turn left onto Upper Red Rock Loop Rd.
+- **1:04 PM – 1:18 PM | Stop 5 — Scenic Pull-Off (Upper Red Rock Loop Rd, Sedona, AZ 86336):** **Free** roadside pull-in parking with close-up views of Cathedral Rock from the west side (no restrooms). Rejoin SR 89A W afterward.
+- **1:18 PM – 1:55 PM | Drive to Camp Verde via Cottonwood (~27 miles · 37 mins):** Continue west on SR 89A W through Cottonwood (passing the SR 89A Scenic Viewpoint above the Verde Valley), then take AZ-260 E to I-17 Exit 287.
+- **1:55 PM – 2:40 PM | Stop 6 — Lunch at McDonald’s (1703 Finnie Flat Rd, Camp Verde, AZ 86322):** Right at I-17 Exit 287 with **free** parking, seating, restrooms, and pork-free options (Filet-O-Fish, McChicken, McCrispy, or Quarter Pounder/Big Mac without bacon).
+- **2:40 PM – 4:01 PM | Return Drive to Phoenix (~91 miles · 1 hr 21 mins):** Take I-17 S → AZ-51 S back to 4722 E Bell Rd, Phoenix, AZ 85032.
+
